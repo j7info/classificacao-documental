@@ -1,0 +1,17 @@
+{
+  "title": "Portaria de diaria",
+  "species": "Portaria",
+  "origin": "Interno produzido",
+  "summary": "Designa servidor para viagem oficial, informa periodo de deslocamento, pagamento de diaria e necessidade de prestacao de contas.",
+  "process_type": "Processo de diaria",
+  "producer": "Presidencia",
+  "recipient": "Servidor ou agente politico",
+  "fields": [
+    "nome do beneficiario",
+    "destino",
+    "data de ida",
+    "data de retorno",
+    "quantidade de diarias",
+    "valor autorizado"
+  ]
+}
